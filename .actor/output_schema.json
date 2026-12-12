@@ -1,0 +1,12 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Website Tech Stack & DNS Output",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Detected Tech Stack & DNS Intel",
+      "description": "Detected CMS, frontend, analytics, CRM, payment stack, and email provider.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    }
+  }
+}

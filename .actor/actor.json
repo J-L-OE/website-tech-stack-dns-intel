@@ -1,0 +1,21 @@
+{
+  "actorSpecification": 1,
+  "name": "website-tech-stack-dns-intel",
+  "title": "Website Tech Stack, CMS & DNS Security Detector",
+  "description": "Detect 50+ technologies (CMS, e-commerce, frontend, analytics, CRM, payments, CDN) plus MX email provider (Google Workspace, Microsoft 365) & SPF/DMARC security for B2B lead scoring.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "js-start"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "defaultRunOptions": {
+    "build": "latest",
+    "timeoutSecs": 300,
+    "memoryMbytes": 256
+  },
+  "dockerfile": "../Dockerfile"
+}

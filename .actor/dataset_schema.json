@@ -1,0 +1,40 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Tech Stack & DNS Intel",
+      "transformation": {
+        "fields": [
+          "domain",
+          "status",
+          "technologies",
+          "cms",
+          "analytics",
+          "crmAndMarketing",
+          "payments",
+          "hostingAndCdn",
+          "emailProvider",
+          "hasSpf",
+          "hasDmarc"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "domain": { "label": "Domain", "format": "text" },
+          "status": { "label": "Status", "format": "text" },
+          "technologies": { "label": "All Tech", "format": "array" },
+          "cms": { "label": "CMS / Shop", "format": "array" },
+          "analytics": { "label": "Analytics", "format": "array" },
+          "crmAndMarketing": { "label": "CRM / Ads", "format": "array" },
+          "payments": { "label": "Payments", "format": "array" },
+          "hostingAndCdn": { "label": "CDN / Host", "format": "array" },
+          "emailProvider": { "label": "Email Suite", "format": "text" },
+          "hasSpf": { "label": "SPF", "format": "boolean" },
+          "hasDmarc": { "label": "DMARC", "format": "boolean" }
+        }
+      }
+    }
+  }
+}

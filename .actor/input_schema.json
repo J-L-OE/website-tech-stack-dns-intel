@@ -1,0 +1,41 @@
+{
+  "title": "Website Tech Stack & DNS Intel Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "Website URLs",
+      "type": "array",
+      "description": "List of company website URLs or domains to fingerprint.",
+      "editor": "stringList",
+      "prefill": [
+        "https://www.shopify.com",
+        "https://linear.app",
+        "https://www.hetzner.com"
+      ]
+    },
+    "includeDnsAudit": {
+      "title": "Include Email Provider & DNS Audit (MX / SPF / DMARC)",
+      "type": "boolean",
+      "description": "Detects email suite (Google Workspace, Microsoft 365, Proton, Zoho, Mimecast) and SPF/DMARC records.",
+      "default": true
+    },
+    "maxConcurrency": {
+      "title": "Max Concurrency",
+      "type": "integer",
+      "description": "Number of domains to scan in parallel.",
+      "default": 8,
+      "minimum": 1,
+      "maximum": 20
+    },
+    "requestTimeoutSecs": {
+      "title": "Request Timeout (seconds)",
+      "type": "integer",
+      "description": "HTTP timeout per request in seconds.",
+      "default": 15,
+      "minimum": 5,
+      "maximum": 45
+    }
+  },
+  "required": ["urls"]
+}

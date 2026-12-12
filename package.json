@@ -1,0 +1,19 @@
+{
+  "name": "website-tech-stack-dns-intel",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Fast HTTP + DNS Website Tech Stack, CMS, Analytics, Payment, CDN, and Email Provider (Google Workspace / M365) detector for B2B lead enrichment.",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node test/run-tests.js"
+  },
+  "dependencies": {
+    "apify": "^3.2.6",
+    "cheerio": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT"
+}
